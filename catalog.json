@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-28T13:48:54.122Z",
+  "generated": "2026-11-28T13:53:18.042Z",
   "launcher": {
-    "version": "1.4.1",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.4.1.exe",
-    "notes": "NEW GAME: The Cashier's Daily Routine!"
+    "version": "1.4.2",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.4.2.exe",
+    "notes": "Shows a short note after the launcher updates itself."
   },
   "games": {
     "pea-story": {
