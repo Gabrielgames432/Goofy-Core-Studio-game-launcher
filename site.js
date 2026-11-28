@@ -28,6 +28,14 @@ const GAMES = [
     features: ['6 maps: City Rooftop, Seaside Boardwalk, Snowy Village, Old Town Market, Fun Fair and the Moonlit Night Wedding', 'Modes: Classic, Endless, Versus and a Daily Challenge', 'Couch co-op (keyboard + up to 5 gamepads) or online with a room code, LAN or Quick Match, with bots filling empty seats', 'S–F ranks, coins, a shop with skins, cases with keys, baker levels and titles'],
     controls: 'P1: WASD · Q/E · Space · Shift   P2: Arrows · Num1/Num2 · RCtrl · Enter   C: camera',
   },
+  {
+    id: 'cashier', title: "The Cashier's Daily Routine", icon: 'images/cashier_icon.png', header: 'images/cashier_shot_storefront.jpg',
+    shots: ['images/cashier_shot_storefront.jpg', 'images/cashier_shot_freak.jpg', 'images/cashier_shot_robbery.jpg'],
+    genre: 'Horror · Simulation · Comedy', tagline: 'A night shift at SEVEN-HELL-EVEN. Open 24/7. Closed never.',
+    description: "You are the cashier at SEVEN-HELL-EVEN. Serve normal customers: scan every item and press the green PAY key. Freaks, robbers and anyone breaking today's rule get the RED BUTTON. Every day there is a new rule, and you only find out about your mistakes at the end of the day. Send away an ordinary customer twice, or serve a freak, and you're fired.",
+    features: ['A new rule every day: read the board on the counter (or press R)', 'Freaks, robbers and rule-breakers mixed in with normal customers', "Robbers pull a gun: hit the RED BUTTON, and don't just hand over the cash", 'Your mistakes are only revealed at the end of the day: LAST CHANCE, then fired'],
+    controls: 'Mouse look · WASD move · Left click / E use hands · Right click inspect · F wave · R rules · Esc pause',
+  },
 ];
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
