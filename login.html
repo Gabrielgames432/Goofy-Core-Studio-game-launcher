@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log In – GoofyCore Studio</title>
+<link rel="icon" href="images/favicon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<script src="site.js"></script>
+<section class="auth">
+  <form class="auth-card" id="form">
+    <img class="logo" src="images/logo_cropped.png" alt="">
+    <h1>Log In</h1>
+    <label>Username or email<input name="login" autocomplete="username" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <div class="error"></div>
+    <button class="btn full" type="submit">LOG IN</button>
+    <p class="switch">New here? <a href="signup.html">Create a free account</a></p>
+  </form>
+</section>
+<script>renderNav('login'); bindForm($('#form'), login, 'account.html');</script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+// GoofyCore Studio website - shared script for every page
+// Download buttons go to download.html, which reads catalog.json and starts the
+// newest launcher setup from GitHub Releases.
+const DOWNLOAD_URL = 'download.html';
+
+const GAMES = [
+  {
+    id: 'pea-story', title: 'The Pea Story', icon: 'images/pea_icon.png', header: 'images/pea_header.png',
+    shots: ['images/pea_shot_boss.jpg', 'images/pea_shot_plains.jpg', 'images/pea_shot_bathroom.jpg'],
+    genre: 'Platformer · Adventure · Comedy', tagline: 'A tiny pea. A giant journey. Through the farmer.',
+    description: 'A farmer picks a little pea, scrubs it and eats it. Now the pea has to get all the way through his body: mouth, throat, stomach, small intestine and large intestine. Then it gets caught by a giant poop, flushed down the toilet into the sewer, climbs out of a manhole and crosses the Plains to get home.',
+    features: ['World 1 – Inside the Farmer: 14 levels from the lips to the POOP CHASE', 'World 2 – The Sewer: warp pipe hatches, valves, rats, and the Rat King', 'World 3 – The Plains: day, sunset and night, with The Crow as boss', "World 4 – The Farmer's Dog: fleas, tapeworms and kibble on acid", 'Online co-op runs: host a room and share the code (like PEA-7K3Q) with a friend'],
+    controls: 'A/D or arrows roll · Space/W jump · S go through a door · E bomb · Q use item · F special attack (runs) · Esc pause',
+  },
+  {
+    id: 'house-across', title: 'The House Across the Street', icon: 'images/house_icon.png', header: 'images/house_header.png',
+    shots: ['images/house_header.png', 'images/house_cover.png'],
+    genre: 'Stealth · Horror · Puzzle', tagline: 'Your new neighbor is hiding something. Find out what.',
+    description: "Your new neighbor, Mr. Grimsby, boards up his windows and drags something heavy into his basement at night. Sneak into his house, solve its puzzles and find out what he's hiding, without letting him see you. Hide, distract him and run, because when he catches you... he really catches you.",
+    features: ['First-person stealth horror across four acts', 'A crooked tower, a sealed wing, and a basement that goes far too deep', '7 different endings and secrets hidden in the dark', 'The Tall Man waiting on the road'],
+    controls: 'WASD move · Mouse look · E interact · Ctrl crouch · Shift run',
+  },
+  {
+    id: 'wedding-cake', title: 'Wedding Cake Delivery', icon: 'images/wedding_icon.png', header: 'images/wedding_shot_city.jpg',
+    shots: ['images/wedding_shot_city.jpg', 'images/wedding_shot_fair.jpg', 'images/wedding_shot_night.jpg'],
+    genre: 'Co-op · Party · Comedy', tagline: "Co-op chaos for 2–5 bakers. Don't drop the cake!",
+    description: 'Your bakers carry a 7-layer wedding cake on a shared tray all the way to the wedding. Move together, or the cake leans, wobbles, loses layers, or slides off the tray completely. Dodge banana peels, pigeons, dogs, skateboarders and revolving doors, then everyone holds LOWER to place the cake on the table.',
+    features: ['6 maps: City Rooftop, Seaside Boardwalk, Snowy Village, Old Town Market, Fun Fair and the Moonlit Night Wedding', 'Modes: Classic, Endless, Versus and a Daily Challenge', 'Couch co-op (keyboard + up to 5 gamepads) or online with a room code, LAN or Quick Match, with bots filling empty seats', 'S–F ranks, coins, a shop with skins, cases with keys, baker levels and titles'],
+    controls: 'P1: WASD · Q/E · Space · Shift   P2: Arrows · Num1/Num2 · RCtrl · Enter   C: camera',
+  },
+];
+
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const $ = (s) => document.querySelector(s);
+
+// ---------- accounts (stored in this browser only) ----------
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+async function hash(text) {
+  if (window.crypto?.subtle) {
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+    return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+  }
+  let h = 0; for (const c of text) h = (h * 31 + c.charCodeAt(0)) | 0; return 'x' + h;
+}
+const accounts = () => store.get('gc_accounts', {});
+const currentUser = () => { const k = store.get('gc_session', null); return k ? accounts()[k] || null : null; };
+
+async function signup({ username, email, password, confirm }) {
+  username = username.trim(); email = email.trim();
+  if (!/^[A-Za-z0-9_]{3,20}$/.test(username)) return 'Username must be 3–20 letters, numbers or _.';
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return 'Please enter a valid email.';
+  if (password.length < 6) return 'Password must be at least 6 characters.';
+  if (password !== confirm) return "Passwords don't match.";
+  const all = accounts(); const key = username.toLowerCase();
+  if (all[key]) return 'That username is taken.';
+  if (Object.values(all).some((a) => a.email.toLowerCase() === email.toLowerCase())) return 'An account with that email already exists.';
+  const salt = Math.random().toString(36).slice(2);
+  all[key] = { username, email, salt, hash: await hash(salt + password), created: new Date().toISOString() };
+  store.set('gc_accounts', all); store.set('gc_session', key);
+  return null;
+}
+async function login({ login, password }) {
+  const all = accounts(); login = login.trim().toLowerCase();
+  const key = all[login] ? login : Object.keys(all).find((k) => all[k].email.toLowerCase() === login);
+  const u = key && all[key];
+  if (!u || (await hash(u.salt + password)) !== u.hash) return 'Wrong username/email or password.';
+  store.set('gc_session', key);
+  return null;
+}
+function logout() { store.set('gc_session', null); location.href = 'index.html'; }
+
+// ---------- shared layout ----------
+function renderNav(active) {
+  const u = currentUser();
+  const link = (href, label, key) => `<a href="${href}" class="${active === key ? 'active' : ''}">${label}</a>`;
+  document.body.insertAdjacentHTML('afterbegin', `
+    <header class="nav"><div class="wrap">
+      <a href="index.html"><img class="logo" src="images/logo_cropped.png" alt="GoofyCore Studio"></a>
+      <a class="brand" href="index.html">GOOFYCORE STUDIO</a>
+      <nav>
+        ${link('index.html#games', 'GAMES', 'games')}
+        ${link('index.html#download', 'DOWNLOAD', 'download')}
+        ${u ? `<a href="account.html" class="${active === 'account' ? 'active' : ''}" style="display:flex;gap:8px;align-items:center"><span class="avatar">${esc(u.username[0].toUpperCase())}</span>${esc(u.username)}</a>`
+            : `${link('login.html', 'LOG IN', 'login')}${link('signup.html', 'SIGN UP', 'signup')}`}
+      </nav>
+    </div></header>`);
+  document.body.insertAdjacentHTML('beforeend', `
+    <footer><div class="wrap">
+      <img src="images/logo_cropped.png" alt="">
+      <span>© ${new Date().getFullYear()} GoofyCore Studio · Weird, funny and spooky indie games.</span>
+      <a href="${DOWNLOAD_URL}" style="margin-left:auto">Download the launcher</a>
+    </div></footer>`);
+}
+
+function gameCard(g) {
+  return `<a class="card" href="game.html?id=${g.id}">
+    <div class="card-img" style="background-image:url('${g.header}')"></div>
+    <div class="card-body">
+      <img class="game-icon" src="${g.icon}" alt="">
+      <div><h3>${esc(g.title)}</h3><small>${esc(g.genre)}</small></div>
+      <span class="tag">FREE</span>
+    </div></a>`;
+}
+
+function bindForm(form, fn, redirect) {
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(form));
+    const err = await fn(data);
+    if (err) form.querySelector('.error').textContent = err;
+    else location.href = redirect;
+  });
+}

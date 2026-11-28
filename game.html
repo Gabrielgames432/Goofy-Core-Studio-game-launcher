@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game – GoofyCore Studio</title>
+<link rel="icon" href="images/favicon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<script src="site.js"></script>
+<main id="page"></main>
+<script>
+  renderNav('games');
+  const g = GAMES.find((x) => x.id === new URLSearchParams(location.search).get('id')) || GAMES[0];
+  document.title = `${g.title} – GoofyCore Studio`;
+  document.querySelector('link[rel=icon]').href = g.icon;
+  $('#page').innerHTML = `
+    <div class="banner" style="background-image:url('${g.header}')"></div>
+    <div class="wrap">
+      <div class="gp-head">
+        <img class="game-icon" src="${g.icon}" alt="${esc(g.title)} icon">
+        <div><h1>${esc(g.title)}</h1><div class="genre">${esc(g.genre)}</div></div>
+      </div>
+      <div class="gp-body">
+        <div>
+          <div class="shots">${g.shots.map((s) => `<img src="${s}" alt="">`).join('')}</div>
+          <h3>ABOUT THIS GAME</h3><p>${esc(g.description)}</p>
+          <h3>FEATURES</h3><ul>${g.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
+          <h3>CONTROLS</h3><p>${esc(g.controls)}</p>
+        </div>
+        <aside class="side">
+          <div class="row"><img class="game-icon" src="${g.icon}" alt="">
+            <div><b>${esc(g.title)}</b><br><small style="color:var(--muted)">GoofyCore Studio</small></div></div>
+          <a class="btn green" href="${DOWNLOAD_URL}">⬇ GET IT FREE</a>
+          <a class="btn ghost" href="index.html#games">MORE GAMES</a>
+          <div class="meta">Developer: GoofyCore Studio<br>Price: Free<br>Platform: Windows<br>Plays in: GoofyCore launcher</div>
+        </aside>
+      </div>
+    </div>`;
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download – GoofyCore Studio</title>
+<link rel="icon" href="images/favicon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<script src="site.js"></script>
+<section class="auth">
+  <div class="auth-card" style="text-align:center">
+    <img class="logo" src="images/logo_cropped.png" alt="">
+    <h1 id="title">Getting your download…</h1>
+    <p id="msg" style="color:var(--muted)">Your GoofyCore Studio setup will start in a moment.</p>
+    <a class="btn green full" id="manual" href="#" style="display:none">⬇ DOWNLOAD SETUP</a>
+    <p class="small-note" style="margin-top:14px">After it downloads, run it. If Windows shows "Windows protected your PC", click <b>More info → Run anyway</b>.</p>
+  </div>
+</section>
+<script>
+  renderNav('download');
+  fetch('catalog.json', { cache: 'no-store' })
+    .then((r) => r.json())
+    .then((c) => {
+      const url = c.launcher && c.launcher.url;
+      if (!url) throw new Error('no launcher');
+      $('#title').textContent = `GoofyCore Studio v${c.launcher.version}`;
+      $('#msg').textContent = 'Your download should start now. If it doesn\'t, click the button.';
+      const a = $('#manual'); a.href = url; a.style.display = 'block';
+      setTimeout(() => { location.href = url; }, 600);
+    })
+    .catch(() => {
+      $('#title').textContent = 'Download not available yet';
+      $('#msg').textContent = 'Please try again in a little while.';
+    });
+</script>
+</body>
+</html>

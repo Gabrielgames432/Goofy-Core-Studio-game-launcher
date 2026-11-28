@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign Up – GoofyCore Studio</title>
+<link rel="icon" href="images/favicon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<script src="site.js"></script>
+<section class="auth">
+  <form class="auth-card" id="form">
+    <img class="logo" src="images/logo_cropped.png" alt="">
+    <h1>Sign Up</h1>
+    <label>Username<input name="username" autocomplete="username" required></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    <label>Password<input name="password" type="password" autocomplete="new-password" required></label>
+    <label>Confirm password<input name="confirm" type="password" autocomplete="new-password" required></label>
+    <div class="error"></div>
+    <button class="btn full" type="submit">CREATE ACCOUNT</button>
+    <p class="switch">Already have an account? <a href="login.html">Log in</a></p>
+  </form>
+</section>
+<script>renderNav('signup'); bindForm($('#form'), signup, 'account.html');</script>
+</body>
+</html>
