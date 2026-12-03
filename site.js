@@ -36,6 +36,14 @@ const GAMES = [
     features: ['A new rule every day: read the board on the counter (or press R)', 'Freaks, robbers and rule-breakers mixed in with normal customers', "Robbers pull a gun: hit the RED BUTTON, and don't just hand over the cash", 'Your mistakes are only revealed at the end of the day: LAST CHANCE, then fired'],
     controls: 'Mouse look · WASD move · Left click / E use hands · Right click inspect · F wave · R rules · Esc pause',
   },
+  {
+    id: 'hearthwood', title: 'Hearthwood', icon: 'images/hearth_icon.png', header: 'images/hearth_header.jpg',
+    shots: ['images/hearth_shot_house.jpg', 'images/hearth_shot_night.jpg', 'images/hearth_shot_bluewood.jpg', 'images/hearth_shot_lab.jpg', 'images/hearth_shot_tower.jpg', 'images/hearth_shot_camp.jpg'],
+    genre: 'Survival · Village builder · Adventure', tagline: 'Build a home. Grow a village. Survive the night.',
+    description: 'A top-down cozy survival game and village builder with side-view caves. Explore an endless world of biomes, seasons and weather, build houses, and watch settlers move in, build, trade and give quests. Loot abandoned buildings, dive into caves and dungeons, and fight their bosses.',
+    features: ['Endless world with many biomes, seasons, weather and a day/night cycle', 'Build houses: settlers move in once you have 2 free houses, then build, trade and give quests', '60 structures: 6 kinds of landmarks and 54 abandoned buildings to walk into and loot', 'Side-view caves and dungeons with bosses', 'Dodge roll, XP, levels and a skill tree with 12 perks', 'Fishing, cooking, mounts, pets and boats'],
+    controls: 'WASD move · LMB tool · RMB/E interact · Shift dodge · Space jump (caves) · F eat · Tab inventory · B build · K skills · J journal · V village · M map · F5 save · Esc menu',
+  },
 ];
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -82,6 +90,8 @@ function logout() { store.set('gc_session', null); location.href = 'index.html';
 
 // ---------- shared layout ----------
 function renderNav(active) {
+  // drawn icons (icons.js) for static <span data-icon="..."> spots
+  document.querySelectorAll('[data-icon]').forEach((el) => { el.outerHTML = icon(el.dataset.icon); });
   const u = currentUser();
   const link = (href, label, key) => `<a href="${href}" class="${active === key ? 'active' : ''}">${label}</a>`;
   document.body.insertAdjacentHTML('afterbegin', `
