@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-28T13:53:18.042Z",
+  "generated": "2026-12-03T18:54:29.443Z",
   "launcher": {
-    "version": "1.4.2",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.4.2.exe",
-    "notes": "Shows a short note after the launcher updates itself."
+    "version": "1.5.0",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.5.0.exe",
+    "notes": "NEW: Hearthwood, achievements, a Settings page and new icons. Accounts are now saved in Documents > GoofyCore Studio > Data."
   },
   "games": {
     "pea-story": {
@@ -25,6 +25,11 @@
       "version": "1.0.0",
       "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/cashier-1.0.0.zip",
       "size": 55238166
+    },
+    "hearthwood": {
+      "version": "1.0.0",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-1.0.0.zip",
+      "size": 38544571
     }
   }
 }
