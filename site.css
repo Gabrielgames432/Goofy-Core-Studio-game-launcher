@@ -112,3 +112,8 @@ footer img { height: 46px; }
   .nav .brand { display: none; }
   .nav nav a { padding: 6px 8px; font-size: 12px; }
 }
+
+/* drawn icons (icons.js) */
+.ico { width: 1em; height: 1em; display: inline-block; vertical-align: -0.14em; flex-shrink: 0; }
+.btn .ico { margin-right: .45em; }
+.feature b .ico { width: 30px; height: 30px; vertical-align: -9px; margin-right: 8px; }
