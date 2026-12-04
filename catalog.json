@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-04T06:59:24.870Z",
+  "generated": "2026-12-04T07:21:25.738Z",
   "launcher": {
-    "version": "1.5.0",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.5.0.exe",
-    "notes": "NEW: Hearthwood, achievements, a Settings page and new icons. Accounts are now saved in Documents > GoofyCore Studio > Data."
+    "version": "1.6.0",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.6.0.exe",
+    "notes": "Real in-game achievements for every game, each with its own icon!"
   },
   "games": {
     "pea-story": {
-      "version": "1.0.1",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/pea-story-1.0.1.zip",
-      "size": 79381747
+      "version": "1.0.2",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/pea-story-1.0.2.zip",
+      "size": 79384468
     },
     "house-across": {
-      "version": "1.0.0",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/house-across-1.0.0.zip",
-      "size": 87500704
+      "version": "1.0.1",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/house-across-1.0.1.zip",
+      "size": 87798156
     },
     "wedding-cake": {
       "version": "1.0.4",
@@ -22,14 +22,14 @@
       "size": 42156601
     },
     "cashier": {
-      "version": "1.0.0",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/cashier-1.0.0.zip",
-      "size": 55238166
+      "version": "1.0.1",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/cashier-1.0.1.zip",
+      "size": 55241127
     },
     "hearthwood": {
-      "version": "1.0.0",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-1.0.0.zip",
-      "size": 38544571
+      "version": "1.0.1",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-1.0.1.zip",
+      "size": 38546444
     }
   }
 }
