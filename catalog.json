@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T18:54:29.443Z",
+  "generated": "2026-12-04T06:59:24.870Z",
   "launcher": {
     "version": "1.5.0",
     "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.5.0.exe",
@@ -17,9 +17,9 @@
       "size": 87500704
     },
     "wedding-cake": {
-      "version": "1.0.3",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/wedding-cake-1.0.3.zip",
-      "size": 42155521
+      "version": "1.0.4",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/wedding-cake-1.0.4.zip",
+      "size": 42156601
     },
     "cashier": {
       "version": "1.0.0",
