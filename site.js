@@ -44,6 +44,14 @@ const GAMES = [
     features: ['Endless world with many biomes, seasons, weather and a day/night cycle', 'Build houses: settlers move in once you have 2 free houses, then build, trade and give quests', '60 structures: 6 kinds of landmarks and 54 abandoned buildings to walk into and loot', 'Side-view caves and dungeons with bosses', 'Dodge roll, XP, levels and a skill tree with 12 perks', 'Fishing, cooking, mounts, pets and boats'],
     controls: 'WASD move · LMB tool · RMB/E interact · Shift dodge · Space jump (caves) · F eat · Tab inventory · B build · K skills · J journal · V village · M map · F5 save · Esc menu',
   },
+  {
+    id: 'hearthwood-mod-editor', title: 'Hearthwood Mod Editor', icon: 'images/modeditor_icon.png', header: 'images/modeditor_header.jpg',
+    shots: ['images/modeditor_header.jpg', 'images/modeditor_shot_recipes.jpg'],
+    genre: 'Tool · Modding · Hearthwood', tagline: 'Paint new items, write recipes, make Hearthwood yours.',
+    description: "Make mods for Hearthwood without writing code. Add new foods and materials and paint their pixel icons, change the game's own items, write workbench, cooking and kiln recipes, take recipes out, and give new worlds extra start items. Mods are saved straight into the Hearthwood mods folder and load the next time you play.",
+    features: ['Pixel painter for item icons with pencil, fill, color picker, undo and a live in-game preview', "New items or changes to any of the game's 119 items: name, food, healing and buffs", "Workbench, cooking and kiln recipes, plus removing the game's own recipes", 'Start items for new worlds, and turning mods on or off with one switch', "Mods go in the MODS folder (Hearthwood's page in the launcher has a MODS button to open it)"],
+    controls: 'B pencil · E eraser · G fill · I color picker · Right-click erase · Ctrl+Z undo · Ctrl+S save',
+  },
 ];
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
