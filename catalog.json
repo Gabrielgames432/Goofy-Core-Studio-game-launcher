@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-05T12:52:47.392Z",
+  "generated": "2026-12-05T13:59:18.013Z",
   "launcher": {
-    "version": "1.7.0",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.7.0.exe",
-    "notes": "Friends! Add friends with your friend code, chat, and invite them to online games. Press Shift+Tab in any game for the new GoofyCore menu."
+    "version": "1.8.0",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.0.exe",
+    "notes": "Mods for Hearthwood! Get the new Hearthwood Mod Editor in the store to paint items and write recipes, and use the new MODS button on Hearthwood's page to open the mods folder."
   },
   "games": {
     "pea-story": {
@@ -27,9 +27,14 @@
       "size": 55241127
     },
     "hearthwood": {
-      "version": "1.0.13",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-1.0.13.zip",
-      "size": 39620099
+      "version": "1.0.14",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-1.0.14.zip",
+      "size": 39627916
+    },
+    "hearthwood-mod-editor": {
+      "version": "1.0.0",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-mod-editor-1.0.0.zip",
+      "size": 114938362
     }
   }
 }
