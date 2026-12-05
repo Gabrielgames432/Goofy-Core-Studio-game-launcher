@@ -47,9 +47,9 @@ const GAMES = [
   {
     id: 'hearthwood-mod-editor', title: 'Hearthwood Mod Editor', icon: 'images/modeditor_icon.png', header: 'images/modeditor_header.jpg',
     shots: ['images/modeditor_header.jpg', 'images/modeditor_shot_recipes.jpg'],
-    genre: 'Tool · Modding · Hearthwood', tagline: 'Paint new items, write recipes, make Hearthwood yours.',
-    description: "Make mods for Hearthwood without writing code. Add new foods and materials and paint their pixel icons, change the game's own items, write workbench, cooking and kiln recipes, take recipes out, and give new worlds extra start items. Mods are saved straight into the Hearthwood mods folder and load the next time you play.",
-    features: ['Pixel painter for item icons with pencil, fill, color picker, undo and a live in-game preview', "New items or changes to any of the game's 119 items: name, food, healing and buffs", "Workbench, cooking and kiln recipes, plus removing the game's own recipes", 'Start items for new worlds, and turning mods on or off with one switch', "Mods go in the MODS folder (Hearthwood's page in the launcher has a MODS button to open it)"],
+    genre: 'Tool · Modding · Hearthwood', tagline: 'Items, armor, blocks, mobs, structures and scripts: make Hearthwood yours.',
+    description: "Make mods for Hearthwood. Add foods, materials, tools and multi-tools, clothes and armor; paint their pixel art; build new blocks, ruins with loot and bosses, and mobs with their own stats, colors, sprites, drops and spawns; write recipes; and use Godot scripts for new right-click actions, GUI windows, animations and events. Mods save straight into the Hearthwood mods folder and load the next time you play.",
+    features: ["Pixel painters for item icons, block textures, clothes and mob sprites (with walk frames)","Items, tools, multi-tools, clothes and armor (8 slots: head to feet), or changes to any game item","Blocks, structures with loot chests and bosses, loot lists, and removing game structures","New mobs that look like a game mob or your own picture, or changes to the game\u0027s mobs","Godot script editor with templates: right-click actions, tool powers, GUI windows, animations, events","Recipes, start items, and turning mods on or off with one switch"],
     controls: 'B pencil · E eraser · G fill · I color picker · Right-click erase · Ctrl+Z undo · Ctrl+S save',
   },
 ];
