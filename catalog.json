@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-04T23:57:26.830Z",
+  "generated": "2026-12-05T06:28:06.498Z",
   "launcher": {
-    "version": "1.6.0",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.6.0.exe",
-    "notes": "Real in-game achievements for every game, each with its own icon!"
+    "version": "1.7.0",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.7.0.exe",
+    "notes": "Friends! Add friends with your friend code, chat, and invite them to online games. Press Shift+Tab in any game for the new GoofyCore menu."
   },
   "games": {
     "pea-story": {
-      "version": "1.0.2",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/pea-story-1.0.2.zip",
-      "size": 79384468
+      "version": "1.0.3",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/pea-story-1.0.3.zip",
+      "size": 79385572
     },
     "house-across": {
       "version": "1.0.1",
@@ -17,9 +17,9 @@
       "size": 87798156
     },
     "wedding-cake": {
-      "version": "1.0.4",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/wedding-cake-1.0.4.zip",
-      "size": 42156601
+      "version": "1.0.5",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/wedding-cake-1.0.5.zip",
+      "size": 42158182
     },
     "cashier": {
       "version": "1.0.1",
