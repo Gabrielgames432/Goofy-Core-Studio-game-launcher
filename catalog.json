@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-05T13:59:18.013Z",
+  "generated": "2026-12-05T14:21:14.519Z",
   "launcher": {
-    "version": "1.8.0",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.0.exe",
-    "notes": "Mods for Hearthwood! Get the new Hearthwood Mod Editor in the store to paint items and write recipes, and use the new MODS button on Hearthwood's page to open the mods folder."
+    "version": "1.8.1",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.1.exe",
+    "notes": "Big modding update! The Hearthwood Mod Editor 1.1 can now make tools, multi-tools, clothes and armor, blocks, structures with loot and bosses, mobs with their own sprites and spawns, and Godot scripts for new actions, GUI and animations."
   },
   "games": {
     "pea-story": {
@@ -27,14 +27,14 @@
       "size": 55241127
     },
     "hearthwood": {
-      "version": "1.0.14",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-1.0.14.zip",
-      "size": 39627916
+      "version": "1.0.15",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-1.0.15.zip",
+      "size": 39648448
     },
     "hearthwood-mod-editor": {
-      "version": "1.0.0",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-mod-editor-1.0.0.zip",
-      "size": 114938362
+      "version": "1.1.0",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-mod-editor-1.1.0.zip",
+      "size": 114991954
     }
   }
 }
