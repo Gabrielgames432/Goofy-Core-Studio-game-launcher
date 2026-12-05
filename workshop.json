@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "games": {
+    "hearthwood": [
+      {
+        "id": "fantastic_world",
+        "name": "fantastic world",
+        "author": "",
+        "version": "1.0.0",
+        "description": "adds a fantastic things",
+        "counts": {
+          "items": 0,
+          "recipes": 0,
+          "blocks": 1,
+          "structures": 0,
+          "mobs": 1,
+          "scripts": 0
+        },
+        "size": 2898,
+        "updated": "2026-12-05T15:01:10.264Z",
+        "file": "workshop/hearthwood/fantastic_world/mod.gcmod",
+        "icon": "workshop/hearthwood/fantastic_world/icon.png",
+        "photo": "workshop/hearthwood/fantastic_world/photo.jpg",
+        "thumb": "workshop/hearthwood/fantastic_world/thumb.jpg",
+        "created": "2026-12-05T15:01:10.264Z"
+      }
+    ]
+  },
+  "updated": "2026-12-05T15:01:10.595Z"
+}
