@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T08:25:13.008Z",
+  "generated": "2026-12-05T12:52:47.392Z",
   "launcher": {
     "version": "1.7.0",
     "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.7.0.exe",
@@ -27,9 +27,9 @@
       "size": 55241127
     },
     "hearthwood": {
-      "version": "1.0.12",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-1.0.12.zip",
-      "size": 39620251
+      "version": "1.0.13",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-1.0.13.zip",
+      "size": 39620099
     }
   }
 }
