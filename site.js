@@ -45,6 +45,14 @@ const GAMES = [
     controls: 'WASD move · LMB tool · RMB/E interact · Shift dodge · Space jump (caves) · F eat · Tab inventory · B build · K skills · J journal · V village · M map · F5 save · Esc menu',
   },
   {
+    id: 'crazy-train', title: 'The Crazy Train', icon: 'images/train_icon.png', header: 'images/train_header.jpg',
+    shots: ['images/train_shot_combat.jpg', 'images/train_shot_boss.jpg', 'images/train_shot_circus.jpg', 'images/train_shot_saloon.jpg', 'images/train_shot_armory.jpg', 'images/train_shot_desert.jpg'],
+    genre: 'Roguelike · Shooter · Wild West', tagline: 'A wild-west roguelike on rails.',
+    description: 'A runaway train full of zombies, bandits and worse is tearing across the desert. Fight your way from car to car with a gun in each hand, dash out of trouble, and blast the baddies apart. Every car is different, from passenger cars and saloons to the circus car, the armory and the meat wagon, and bosses wait along the way.',
+    features: ['26 train cars to clear, each with its own layout and baddies', '5 bosses, including the Iron Conductor, the Dead Marshal and the Hellfire Preacher', 'Dual-wield guns: a different weapon in each hand', 'Zombies on springy ragdoll joints that blow apart (contains blood and gore)', 'Hats, boots, capes and other pick-ups that change your run'],
+    controls: 'WASD/arrows move · Mouse aim · LMB shoot · RMB/Space/Shift dash · E/F interact · C camera · Esc/P pause',
+  },
+  {
     id: 'hearthwood-mod-editor', title: 'Hearthwood Mod Editor', icon: 'images/modeditor_icon.png', header: 'images/modeditor_header.jpg',
     shots: ['images/modeditor_header.jpg', 'images/modeditor_shot_recipes.jpg'],
     genre: 'Tool · Modding · Hearthwood', tagline: 'Items, armor, blocks, mobs, structures and scripts: make Hearthwood yours.',
