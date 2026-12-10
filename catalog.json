@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-05T16:23:02.197Z",
+  "generated": "2026-12-10T16:51:47.273Z",
   "launcher": {
-    "version": "1.8.3",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.3.exe",
-    "notes": "New: the Workshop! Browse and download Hearthwood mods in the new WORKSHOP tab, turn them on or off, and get updates. Hearthwood also has a Mods menu on its title screen."
+    "version": "1.8.4",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.4.exe",
+    "notes": "New game: The Crazy Train, a wild-west roguelike on rails. Fight your way through 26 train cars full of zombies, bandits and bosses."
   },
   "games": {
     "pea-story": {
@@ -35,6 +35,11 @@
       "version": "1.1.0",
       "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-mod-editor-1.1.0.zip",
       "size": 114991954
+    },
+    "crazy-train": {
+      "version": "1.0.0",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/crazy-train-1.0.0.zip",
+      "size": 86770057
     }
   }
 }
