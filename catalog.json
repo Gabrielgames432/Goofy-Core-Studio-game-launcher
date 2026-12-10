@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T16:51:47.273Z",
+  "generated": "2026-12-10T17:26:22.085Z",
   "launcher": {
     "version": "1.8.4",
     "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.4.exe",
@@ -37,9 +37,9 @@
       "size": 114991954
     },
     "crazy-train": {
-      "version": "1.0.0",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/crazy-train-1.0.0.zip",
-      "size": 86770057
+      "version": "1.0.1",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/crazy-train-1.0.1.zip",
+      "size": 86770281
     }
   }
 }
