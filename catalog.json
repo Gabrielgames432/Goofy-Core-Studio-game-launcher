@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-11T08:19:47.031Z",
+  "generated": "2026-12-11T08:21:48.964Z",
   "launcher": {
-    "version": "1.8.6",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.6.exe",
+    "version": "1.8.7",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.7.exe",
     "notes": "The Crazy Train update: 4 new bosses, 4 new classes, new guns and wagons, and 25 achievements."
   },
   "games": {
