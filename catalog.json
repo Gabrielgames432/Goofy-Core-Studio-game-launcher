@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-10T21:31:19.823Z",
+  "generated": "2026-12-11T08:19:47.031Z",
   "launcher": {
-    "version": "1.8.5",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.5.exe",
-    "notes": "The Crazy Train now has 23 achievements, plus two new classes, crazy goats and tougher bosses."
+    "version": "1.8.6",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.6.exe",
+    "notes": "The Crazy Train update: 4 new bosses, 4 new classes, new guns and wagons, and 25 achievements."
   },
   "games": {
     "pea-story": {
@@ -37,9 +37,9 @@
       "size": 114991954
     },
     "crazy-train": {
-      "version": "1.0.3",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/crazy-train-1.0.3.zip",
-      "size": 88516119
+      "version": "1.0.4",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/crazy-train-1.0.4.zip",
+      "size": 106927692
     }
   }
 }
