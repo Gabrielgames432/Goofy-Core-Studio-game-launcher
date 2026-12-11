@@ -49,7 +49,7 @@ const GAMES = [
     shots: ['images/train_shot_combat.jpg', 'images/train_shot_boss.jpg', 'images/train_shot_circus.jpg', 'images/train_shot_saloon.jpg', 'images/train_shot_armory.jpg', 'images/train_shot_desert.jpg'],
     genre: 'Roguelike · Shooter · Wild West', tagline: 'A wild-west roguelike on rails.',
     description: 'A runaway train full of zombies, bandits and worse is tearing across the desert. Fight your way from wagon to wagon with a gun in each hand, dash out of trouble, and blast the baddies apart. Every wagon is different, from passenger wagons and saloons to the circus wagon, the armory and the meat wagon, and bosses wait along the way.',
-    features: ['25 to 100 train wagons per run, plus an Endless mode and run modifiers', '7 classes: the Outlaw, Bushwhacker, Demolitionist, Wrangler, Tinkerer, Blacksmith and Trapper', '9 bosses and 25 achievements to earn', 'Bosses like the Iron Conductor, the Ringmaster and the Bone Beast', 'Dual-wield guns: a different weapon in each hand', 'Zombies on springy ragdoll joints that blow apart (contains blood and gore)', 'Hats, boots, capes and other pick-ups that change your run'],
+    features: ['25 to 100 train wagons per run, plus an Endless mode and run modifiers', '7 classes: the Outlaw, Bushwhacker, Demolitionist, Wrangler, Tinkerer, Blacksmith and Trapper', '12 bosses and 35 achievements to earn', 'Bosses like the Iron Conductor, the Ringmaster and the Bone Beast', 'Dual-wield guns: a different weapon in each hand', 'Zombies on springy ragdoll joints that blow apart (contains blood and gore)', 'Hats, boots, capes and other pick-ups that change your run'],
     controls: 'WASD/arrows move · Mouse aim · LMB shoot · RMB/Space/Shift dash · E/F interact · C camera · Esc/P pause',
   },
   {
