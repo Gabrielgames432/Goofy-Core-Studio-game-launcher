@@ -53,6 +53,14 @@ const GAMES = [
     controls: 'WASD/arrows move · Mouse aim · LMB shoot · RMB/Space/Shift dash · E/F interact · C camera · Esc/P pause',
   },
   {
+    id: 'laser-lag', title: 'Laser Lag', icon: 'images/laser_icon.png', header: 'images/laser_header.jpg',
+    shots: ['images/laser_shot_duel.jpg', 'images/laser_shot_zombies.jpg', 'images/laser_shot_football.jpg'],
+    genre: 'Shooter · Arena · Comedy', tagline: 'Neon laser tag where the game itself keeps breaking.',
+    description: 'Laser tag in glowing neon arenas against a squad of bots, in a game that cannot stop lagging. Sooner or later something breaks: gravity switches off, the textures go missing, or Trojan.exe fills your screen with ads. Race through 23 weapons, hold off pixel zombies, hide as a coffee mug, or shoot a giant ball into the enemy goal.',
+    features: ['8 modes: Deathmatch, Weapon Race, Infection, Boss Lag, Zombie Waves, Capture the USB, Hide and Seek and Laser Football', '23 weapons, from the laser pistol to the black hole launcher, plus grenades and black holes', 'Game Lagged events, and a 7 kill streak lets you start one yourself', '7 maps, up to 19 bots and 4 difficulties', '20 ranks, a coin shop, gun skins, hats, taunts and loot chests (no real money)', '35 achievements to earn (contains cartoon blood and gore)'],
+    controls: 'WASD move · Mouse aim · LMB shoot · RMB aim · Shift sprint · Space jump · R reload · G grenade · B black hole · E open drop · T taunt · Q start a lag · Tab scores · Esc pause',
+  },
+  {
     id: 'hearthwood-mod-editor', title: 'Hearthwood Mod Editor', icon: 'images/modeditor_icon.png', header: 'images/modeditor_header.jpg',
     shots: ['images/modeditor_header.jpg', 'images/modeditor_shot_recipes.jpg'],
     genre: 'Tool · Modding · Hearthwood', tagline: 'Items, armor, blocks, mobs, structures and scripts: make Hearthwood yours.',
