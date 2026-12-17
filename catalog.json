@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-11T15:13:15.821Z",
+  "generated": "2026-12-17T20:30:20.134Z",
   "launcher": {
-    "version": "1.8.8",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.8.exe",
-    "notes": "The Crazy Train update: 3 new bosses, gold and stations, roof fights, wild animals, and 10 new achievements (35 in all)."
+    "version": "1.8.9",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.9.exe",
+    "notes": "New game: Laser Lag! Neon laser tag with 8 modes, 23 weapons and 35 achievements."
   },
   "games": {
     "pea-story": {
@@ -40,6 +40,11 @@
       "version": "1.0.7",
       "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/crazy-train-1.0.7.zip",
       "size": 107117175
+    },
+    "laser-lag": {
+      "version": "1.0.0",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/laser-lag-1.0.0.zip",
+      "size": 44824644
     }
   }
 }
