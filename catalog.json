@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-17T20:30:20.134Z",
+  "generated": "2026-12-21T21:03:36.884Z",
   "launcher": {
-    "version": "1.8.9",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.8.9.exe",
-    "notes": "New game: Laser Lag! Neon laser tag with 8 modes, 23 weapons and 35 achievements."
+    "version": "1.9.0",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.9.0.exe",
+    "notes": "New game: dump ways to fish! A cozy, very odd fishing game with 60+ fish, 5 legendary bosses and a swamp with a secret."
   },
   "games": {
     "pea-story": {
@@ -45,6 +45,11 @@
       "version": "1.0.0",
       "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/laser-lag-1.0.0.zip",
       "size": 44824644
+    },
+    "dump-ways-to-fish": {
+      "version": "1.0.0",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/dump-ways-to-fish-1.0.0.zip",
+      "size": 249348331
     }
   }
 }
