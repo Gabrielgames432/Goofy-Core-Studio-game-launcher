@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T21:22:53.460Z",
+  "generated": "2026-12-21T21:31:05.621Z",
   "launcher": {
     "version": "1.9.0",
     "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.9.0.exe",
@@ -22,14 +22,14 @@
       "size": 42158182
     },
     "cashier": {
-      "version": "1.0.1",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/cashier-1.0.1.zip",
-      "size": 55241127
+      "version": "1.0.2",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/cashier-1.0.2.zip",
+      "size": 76265972
     },
     "hearthwood": {
-      "version": "1.0.17",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-1.0.17.zip",
-      "size": 39685790
+      "version": "1.0.18",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/hearthwood-1.0.18.zip",
+      "size": 39686187
     },
     "hearthwood-mod-editor": {
       "version": "1.1.0",
