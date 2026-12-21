@@ -61,6 +61,14 @@ const GAMES = [
     controls: 'WASD move · Mouse aim · LMB shoot · RMB aim · Shift sprint · Space jump · R reload · G grenade · B black hole · E open drop · T taunt · Q start a lag · Tab scores · Esc pause',
   },
   {
+    id: 'dump-ways-to-fish', title: 'dump ways to fish', icon: 'images/fish_icon.png', header: 'images/fish_header.jpg',
+    shots: ['images/fish_shot_swamp.jpg', 'images/fish_shot_cave.jpg', 'images/fish_shot_graveyard.jpg'],
+    genre: 'Fishing · Adventure · Comedy', tagline: 'Is that... a banana?',
+    description: 'A cozy, very odd fishing game. You are Grandpa, with a cane pole, a dock and a swamp full of things that should not have fins. Catch bananafish, pizza rays and a fish that is also a front door, sell them at the bazaar, build stranger rods, and read the letters in the bottles to find out what went wrong with the water.',
+    features: ['More than 60 kinds of fish, from bluegill to the Galaxy Catfish', '5 legendary bosses, including Old Dumpy, the Bone Widow and the Storm Queen', '4 places to explore by boat: the swamp, a sunken village, a foggy graveyard and a crystal cave', '17 rods to build, buy or win, and baits from worms to used socks', 'Run your own fish stall and haggle, help the neighbours, and recycle big trash to clean the swamp', 'Day and night, fog, rain and thunderstorms: some fish only bite at the right moment', 'A story told in 12 bottled letters, with a choice at the end'],
+    controls: 'WASD move / paddle · Mouse look · LMB cast and reel · RMB pull out · E use · Q bait · Tab bag · G fish guide · J notebook · Space jump · Esc menu',
+  },
+  {
     id: 'hearthwood-mod-editor', title: 'Hearthwood Mod Editor', icon: 'images/modeditor_icon.png', header: 'images/modeditor_header.jpg',
     shots: ['images/modeditor_header.jpg', 'images/modeditor_shot_recipes.jpg'],
     genre: 'Tool · Modding · Hearthwood', tagline: 'Items, armor, blocks, mobs, structures and scripts: make Hearthwood yours.',
