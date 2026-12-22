@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-22T05:34:01.368Z",
+  "generated": "2026-12-22T05:43:31.784Z",
   "launcher": {
-    "version": "1.9.0",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.9.0.exe",
-    "notes": "New game: dump ways to fish! A cozy, very odd fishing game with 60+ fish, 5 legendary bosses and a swamp with a secret."
+    "version": "1.9.1",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.9.1.exe",
+    "notes": "dump ways to fish now has 35 achievements to earn, from your first nibble to the Storm Queen."
   },
   "games": {
     "pea-story": {
@@ -47,9 +47,9 @@
       "size": 44824644
     },
     "dump-ways-to-fish": {
-      "version": "1.0.2",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/dump-ways-to-fish-1.0.2.zip",
-      "size": 249348127
+      "version": "1.0.3",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/dump-ways-to-fish-1.0.3.zip",
+      "size": 249351701
     }
   }
 }
