@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T05:43:31.784Z",
+  "generated": "2026-12-22T06:07:36.297Z",
   "launcher": {
     "version": "1.9.1",
     "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.9.1.exe",
@@ -47,9 +47,9 @@
       "size": 44824644
     },
     "dump-ways-to-fish": {
-      "version": "1.0.3",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/dump-ways-to-fish-1.0.3.zip",
-      "size": 249351701
+      "version": "1.0.4",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/dump-ways-to-fish-1.0.4.zip",
+      "size": 249352079
     }
   }
 }
