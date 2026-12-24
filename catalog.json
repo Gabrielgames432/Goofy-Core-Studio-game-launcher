@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-23T13:52:39.984Z",
+  "generated": "2026-12-24T20:59:57.335Z",
   "launcher": {
-    "version": "1.9.2",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.9.2.exe",
-    "notes": "Big dump ways to fish update: 150 kinds of fish, boat upgrades, rods that get better, and something waiting behind the crystal cave."
+    "version": "1.10.0",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.10.0.exe",
+    "notes": "New app: Desktop Friend. A little pixel man lives on your desktop, talks with you, remembers it and helps you on the PC. Three modes, seven languages, and the AI runs on your own computer."
   },
   "games": {
     "pea-story": {
@@ -50,6 +50,11 @@
       "version": "1.0.5",
       "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/dump-ways-to-fish-1.0.5.zip",
       "size": 302988426
+    },
+    "desktop-friend": {
+      "version": "1.14.0",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/desktop-friend-1.14.0.zip",
+      "size": 115072070
     }
   }
 }
