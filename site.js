@@ -76,6 +76,14 @@ const GAMES = [
     features: ["Pixel painters for item icons, block textures, clothes and mob sprites (with walk frames)","Items, tools, multi-tools, clothes and armor (8 slots: head to feet), or changes to any game item","Blocks, structures with loot chests and bosses, loot lists, and removing game structures","New mobs that look like a game mob or your own picture, or changes to the game\u0027s mobs","Godot script editor with templates: right-click actions, tool powers, GUI windows, animations, events","Recipes, start items, and turning mods on or off with one switch"],
     controls: 'B pencil · E eraser · G fill · I color picker · Right-click erase · Ctrl+Z undo · Ctrl+S save',
   },
+  {
+    id: 'desktop-friend', title: 'Desktop Friend', icon: 'images/desktopfriend_icon.png', header: 'images/desktopfriend_header.jpg',
+    shots: ['images/desktopfriend_header.jpg', 'images/desktopfriend_shot_modes.jpg', 'images/desktopfriend_shot_chat.jpg', 'images/desktopfriend_shot_settings.jpg'],
+    genre: 'App · Companion · AI', tagline: 'A little pixel man who lives on your desktop and really talks.',
+    description: "Smudge is a small grey pixel man who walks around on your screen. He talks out loud, answers in a chat or by voice, remembers what you talked about, notices what you are watching or playing and helps you find things on the PC. The AI runs on your own computer, so your talks stay with you. On the first start he offers to download his AI, voices and microphone part (about 4 to 13 GB, depending on your PC). Without them he still walks around and chats with ready lines. Aggressive mode swears and is for adults only: it is off until you switch it on and confirm.",
+    features: ["Three modes: peaceful, normal and aggressive (18+, strong language, off by default)","Talk by typing or with your voice; he answers with feelings and remembers your talks","English, British, Russian, Hebrew, Arabic, Portuguese and Brazilian","16 more characters from The Pea Story, The House Across the Street, The Crazy Train and Dump Ways to Fish","Hats, outfits, faces and thousands of voice settings","Finds files, opens programs and websites, sets timers. Never deletes, buys or sends anything","Looks at the screen only if you allow it; pictures never leave the PC","Best with 16 GB of memory and a graphics card with 4 GB or more; slower PCs get a smaller AI"],
+    controls: 'Right-click him for the menu · Drag to carry him · Click to poke · Ctrl+Alt+J to talk',
+  },
 ];
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
