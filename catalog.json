@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T08:43:14.473Z",
+  "generated": "2026-12-26T10:02:16.970Z",
   "launcher": {
     "version": "1.10.0",
     "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.10.0.exe",
@@ -52,9 +52,9 @@
       "size": 302988426
     },
     "desktop-friend": {
-      "version": "1.21.0",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/desktop-friend-1.21.0.zip",
-      "size": 118038850
+      "version": "1.22.0",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/desktop-friend-1.22.0.zip",
+      "size": 118103795
     }
   }
 }
