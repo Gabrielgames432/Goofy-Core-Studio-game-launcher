@@ -69,6 +69,14 @@ const GAMES = [
     controls: 'WASD move / paddle · Mouse look · LMB cast and reel · RMB pull out · E use · Q bait · Tab bag · G fish guide · J notebook · Space jump · Esc menu',
   },
   {
+    id: 'the-stalker', title: 'The Stalker Horror', icon: 'images/stalker_icon.png', header: 'images/stalker_shot_hospital.jpg',
+    shots: ['images/stalker_shot_hospital.jpg', 'images/stalker_shot_cult.jpg', 'images/stalker_shot_hall.jpg'],
+    genre: 'Horror · Stealth · Exploration', tagline: 'They forgot those buildings. You didn\'t.',
+    description: 'You explore the abandoned buildings of an old city with a film camera. Sneak past the guards, photograph what was left behind and bring the film home to develop it, because if you are caught the pictures are gone. At night the empty buildings are not always empty: people in hoods stand around their candles, and somebody walks the corridors with a knife.',
+    features: ['A whole city to walk, with more than 20 abandoned places: hospitals, factories, schools, cinemas, a prison and an observatory', 'Over 100 photographs to take, develop at home and hang on your wall', 'Guards and dogs that see and hear you: crouch, lean round corners, hide, or cut a hole in the fence', 'A cult that meets at night: film them, sell the story, or keep quiet and see what they want', 'Sell prints to the newspaper and buy film, batteries, tools, lenses and pepper spray', 'Day, dusk and night, rain and snow, a bicycle and a moped', 'Contains scary scenes, violence and blood. Large download, needs a graphics card with Vulkan or Direct3D 12'],
+    controls: 'WASD walk · Shift run · Ctrl/C crouch · Space jump · Q lean · E use · RMB raise camera · LMB take photo · Wheel zoom · F flashlight · R battery · X cut fence · 1/2/3 hands, light, spray · V change camera · B backpack · Tab map · Esc pause',
+  },
+  {
     id: 'hearthwood-mod-editor', title: 'Hearthwood Mod Editor', icon: 'images/modeditor_icon.png', header: 'images/modeditor_header.jpg',
     shots: ['images/modeditor_header.jpg', 'images/modeditor_shot_recipes.jpg'],
     genre: 'Tool · Modding · Hearthwood', tagline: 'Items, armor, blocks, mobs, structures and scripts: make Hearthwood yours.',
