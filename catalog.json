@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-30T06:17:42.192Z",
+  "generated": "2026-12-30T15:12:00.333Z",
   "launcher": {
-    "version": "1.11.0",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.11.0.exe",
-    "notes": "New game: The Stalker Horror. Explore an abandoned city with a film camera, sneak past the guards, and find out who lights the candles at night."
+    "version": "1.11.1",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.11.1.exe",
+    "notes": "The Stalker Horror now has 35 achievements to earn, from your first photograph to the last abandoned building."
   },
   "games": {
     "pea-story": {
@@ -57,9 +57,9 @@
       "size": 118103795
     },
     "the-stalker": {
-      "version": "1.0.0",
-      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/the-stalker-1.0.0.zip",
-      "size": 448463921
+      "version": "1.0.1",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/the-stalker-1.0.1.zip",
+      "size": 448320608
     }
   }
 }
