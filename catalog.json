@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-26T10:02:16.970Z",
+  "generated": "2026-12-30T06:17:42.192Z",
   "launcher": {
-    "version": "1.10.0",
-    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.10.0.exe",
-    "notes": "New app: Desktop Friend. A little pixel man lives on your desktop, talks with you, remembers it and helps you on the PC. Three modes, seven languages, and the AI runs on your own computer."
+    "version": "1.11.0",
+    "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/GoofyCore-Studio-Setup-1.11.0.exe",
+    "notes": "New game: The Stalker Horror. Explore an abandoned city with a film camera, sneak past the guards, and find out who lights the candles at night."
   },
   "games": {
     "pea-story": {
@@ -55,6 +55,11 @@
       "version": "1.22.0",
       "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/desktop-friend-1.22.0.zip",
       "size": 118103795
+    },
+    "the-stalker": {
+      "version": "1.0.0",
+      "url": "https://github.com/Gabrielgames432/Goofy-Core-Studio-game-launcher/releases/download/downloads/the-stalker-1.0.0.zip",
+      "size": 448463921
     }
   }
 }
